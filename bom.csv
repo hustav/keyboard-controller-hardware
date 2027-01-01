@@ -1,0 +1,21 @@
+Reference,Quantity,Value,Package or footprint,Notes
+U1,1,AT90USB1286-A,TQFP-64 14x14 mm 0.8 mm pitch,Same microcontroller as the Teensy++ 2.0
+Y1,1,16 MHz crystal,HC-49 SMD pads,12 pF load capacitance (C2 and C3 are chosen for this)
+"C2,C3",2,15 pF,0402,Ceramic C0G/NP0
+"C1,C4,C7",3,0.1 uF,3216 (EIA-3216-10),Decoupling; polarized symbol and footprint
+C5,1,10 uF,3216 (EIA-3216-10),USB supply; polarized symbol and footprint
+C6,1,1 uF,3216 (EIA-3216-10),UCAP regulator output; polarized symbol and footprint
+"R1,R2",2,22 ohm,1206,USB data line series resistors
+"R3,R4,R5",3,1.8 kohm,1206,LED transistor base resistors
+"R6,R7,R8",3,120 ohm,1206,LED series resistors
+R9,1,1 kohm,1206,HWB pull-down
+"Q1,Q2,Q3",3,MMBT3904,SOT-23,Lock LED drivers
+SW1,1,6 mm push button,Through-hole,Reset
+J1,1,USB B socket,Lumberg 2411 02,Through-hole
+J2,1,1x12 socket 2.54 mm,Through-hole,Matrix strobes and lock LEDs
+J3,1,1x16 socket 2.54 mm,Through-hole,Matrix senses
+J4,1,2x03 header 2.54 mm,Through-hole,ISP programming
+J5,1,1x03 header 2.54 mm,Through-hole,Speaker
+J6,1,1x04 header 2.54 mm,Through-hole,PS/2 mouse or trackball
+J7,1,1x03 header 2.54 mm,Through-hole,Selects Reset or SS for ISP pin 5
+J11,1,2x08 socket 2.54 mm,Through-hole,Spare pins
