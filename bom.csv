@@ -3,6 +3,7 @@ U1,1,AT90USB1286-A,TQFP-64 14x14 mm 0.8 mm pitch,Same microcontroller as the Tee
 Y1,1,16 MHz crystal,HC-49 SMD pads,12 pF load capacitance (C2 and C3 are chosen for this)
 "C2,C3",2,15 pF,0402,Ceramic C0G/NP0
 "C1,C4,C7",3,0.1 uF,3216 (EIA-3216-10),Decoupling; polarized symbol and footprint
+C8,1,0.1 uF,0603,"Ceramic X7R, 16 V or more; decoupling for U1 pin 64 (AVCC)"
 C5,1,10 uF,3216 (EIA-3216-10),USB supply; polarized symbol and footprint
 C6,1,1 uF,3216 (EIA-3216-10),UCAP regulator output; polarized symbol and footprint
 "R1,R2",2,22 ohm,1206,USB data line series resistors
